@@ -1,0 +1,9 @@
+/target
+/.idea
+*.iml
+/.mvn
+/.classpath
+/.project
+/.settings
+*.log
+.DS_Store
